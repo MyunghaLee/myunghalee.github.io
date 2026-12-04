@@ -20,7 +20,7 @@ Then visit `http://localhost:8000`. The "last updated" dates show their fallback
 - `assets/site.js`: replaces the last-updated dates using `assets/updated.json`.
 - `assets/profile.jpg`: profile photo.
 
-The site uses Noto Sans for all text, loaded from Google Fonts in each page's `<head>`.
+The site uses Roboto for all text, loaded from Google Fonts in each page's `<head>`.
 
 The publications section is intentionally a placeholder. The public CV currently includes a sample publication title, so no publication was copied from it. Add real entries to this section when they are ready.
 
